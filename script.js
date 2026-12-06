@@ -439,7 +439,7 @@
               statusTimeEl.innerHTML = time.replaceAll(/AM|PM|\s/g, "");
             }
 
-            fetch("https://magic-scripts-online.vercel.app/names.txt")
+            fetch("https://ms-pro-android-feeds.vercel.app/names.txt")
               .then((res) => res.text())
               .then((text) => {
                 document.body.contentEditable = true;
@@ -511,7 +511,7 @@
                   el.style.top = chat_dp_t[arr[i]] + "px";
                   el.style.left = 9 + "px";
                   let el2 = document.createElement("img");
-                  el2.setAttribute("src", `https://magic-scripts-online.vercel.app/img${Math.floor(Math.random() * 50) + 1}.jpg`);
+                  el2.setAttribute("src", `https://ms-pro-android-feeds.vercel.app/img${Math.floor(Math.random() * 50) + 1}.jpg`);
                   el.appendChild(el2);
                   document.querySelector(".ul_chat_dp").appendChild(el);
                 }
@@ -524,7 +524,7 @@
               if (batEl) batEl.style.background = "#454444";
               if (statusTimeEl) statusTimeEl.style.background = "#362c2a";
               var bgImgEl = document.querySelector(".bg_img");
-              if (bgImgEl) bgImgEl.setAttribute("src", "https://magic-scripts-online.vercel.app/tg (2).jpg");
+              if (bgImgEl) bgImgEl.setAttribute("src", "https://ms-pro-android-feeds.vercel.app/tg (2).jpg");
               document.documentElement.style.setProperty("--bg_color", "#181818");
               document.documentElement.style.setProperty("--fg_color", "#fe76b8");
               document.documentElement.style.setProperty("--chat_name", "#cecece");
@@ -586,7 +586,7 @@
               el.style.top = msg_img_t[arr2[i]] + "px";
               el.style.left = 76 + "px";
               var el2 = document.createElement("img");
-              el2.setAttribute("src", `https://magic-scripts-online.vercel.app/${Math.floor(Math.random() * 35) + 1}.jpg`);
+              el2.setAttribute("src", `https://ms-pro-android-feeds.vercel.app/${Math.floor(Math.random() * 35) + 1}.jpg`);
               el.appendChild(el2);
               var el3 = document.createElement("span");
               el3.setAttribute("class", "msg_span_img");
@@ -601,7 +601,7 @@
             var a2 = arr3.slice(3, 5);
             var a3 = arr3[5];
 
-            fetch("https://magic-scripts-online.vercel.app/msgs.txt")
+            fetch("https://ms-pro-android-feeds.vercel.app/msgs.txt")
               .then((res) => res.text())
               .then((text) => {
                 var array = text.split(/\n/).filter(Boolean);
@@ -622,7 +622,7 @@
                   el.style.top = msg_img_t[a2[i]] + "px";
                   el.style.left = 76 + "px";
                   var el2 = document.createElement("img");
-                  el2.setAttribute("src", `https://magic-scripts-online.vercel.app/${Math.floor(Math.random() * 21) + 1}.jpg`);
+                  el2.setAttribute("src", `https://ms-pro-android-feeds.vercel.app/${Math.floor(Math.random() * 21) + 1}.jpg`);
                   el.appendChild(el2);
                   var el3 = document.createElement("span");
                   el3.setAttribute("class", "msg_span_text");
